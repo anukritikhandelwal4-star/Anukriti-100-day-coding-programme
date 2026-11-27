@@ -1,4 +1,4 @@
 /* Reverse a string. */
 #include <stdio.h>
 #include <string.h>
-int main(){char s;scanf("%s",s);int l=strlen(s);for(int i=l-1;i>=0;i--)printf("%c",s[i]);printf("\n");return 0;}
+int main(){char s[256];scanf("%s",s);int l=strlen(s);for(int i=l-1;i>=0;i--)printf("%c",s[i]);printf("\n");return 0;}

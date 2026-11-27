@@ -3,4 +3,4 @@
 #include <string.h>
 enum Gender{MALE,FEMALE};
 struct Person{enum Gender g;};
-int main(){char s;scanf("%s",s);struct Person p={!strcmp(s,"MALE")?MALE:FEMALE};printf("%s\n",p.g==MALE?"Male":"Female");return 0;}
+int main(){char s[20];scanf("%s",s);struct Person p={!strcmp(s,"MALE")?MALE:FEMALE};printf("%s\n",p.g==MALE?"Male":"Female");return 0;}
