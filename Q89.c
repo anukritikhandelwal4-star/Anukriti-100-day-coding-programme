@@ -1,6 +1,3 @@
-/*
-Q89 (C Programming Challenge)
-*/
-
+/* Count frequency of a given character in a string. */
 #include <stdio.h>
-int main() { return 0; }
+int main(){char s,ch;int c=0;scanf("%s %c",s,&ch);for(int i=0;s[i];i++)if(s[i]==ch)c++;printf("%d\n",c);return 0;}

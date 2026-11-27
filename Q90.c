@@ -1,6 +1,3 @@
-/*
-Q90 (C Programming Challenge)
-*/
-
+/* Toggle case of each character in a string. */
 #include <stdio.h>
-int main() { return 0; }
+int main(){char s;scanf("%s",s);for(int i=0;s[i];i++){if(s[i]>=97&&s[i]<=122)s[i]-=32;else if(s[i]>=65&&s[i]<=90)s[i]+=32;}printf("%s\n",s);return 0;}

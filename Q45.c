@@ -1,6 +1,3 @@
-/*
-Q45 (C Programming Challenge)
-*/
-
+/* Write a program to find the sum of the series: 2/3 + 4/7 + 6/11 + 8/15 + ... up to n terms. */
 #include <stdio.h>
-int main() { return 0; }
+int main(){int n;double s=0.0;scanf("%d",&n);for(int i=1;i<=n;i++)s+=(double)(2*i)/(4*i-1);printf("Approximate sum: %.2lf\n",s);return 0;}

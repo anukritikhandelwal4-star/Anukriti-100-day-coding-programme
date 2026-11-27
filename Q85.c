@@ -1,6 +1,4 @@
-/*
-Q85 (C Programming Challenge)
-*/
-
+/* Reverse a string. */
 #include <stdio.h>
-int main() { return 0; }
+#include <string.h>
+int main(){char s;scanf("%s",s);int l=strlen(s);for(int i=l-1;i>=0;i--)printf("%c",s[i]);printf("\n");return 0;}

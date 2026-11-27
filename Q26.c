@@ -1,6 +1,3 @@
-/*
-Q26 (C Programming Challenge)
-*/
-
+/* Write a program to print numbers from 1 to n. */
 #include <stdio.h>
-int main() { return 0; }
+int main(){int n;scanf("%d",&n);for(int i=1;i<=n;i++)printf("%d%s",i,i==n?"":" ");printf("\n");return 0;}

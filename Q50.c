@@ -1,6 +1,3 @@
-/*
-Q50 (C Programming Challenge)
-*/
-
+/* Write a program to print inverted right-aligned star pattern. */
 #include <stdio.h>
-int main() { return 0; }
+int main(){for(int i=0;i<5;i++){for(int s=0;s<i;s++)printf(" ");for(int j=0;j<5-i;j++)printf("*");printf("\n");}return 0;}

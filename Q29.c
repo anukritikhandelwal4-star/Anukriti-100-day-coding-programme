@@ -1,6 +1,3 @@
-/*
-Q29 (C Programming Challenge)
-*/
-
+/* Write a program to calculate the factorial of a number. */
 #include <stdio.h>
-int main() { return 0; }
+int main(){int n;long long f=1;scanf("%d",&n);for(int i=1;i<=n;i++)f*=i;printf("%lld\n",f);return 0;}

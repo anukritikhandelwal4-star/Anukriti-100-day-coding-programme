@@ -1,7 +1,3 @@
-/*
-Q63 (File Handling)
-Check if file exists and read content.
-*/
-
+/* Merge two arrays. */
 #include <stdio.h>
-int main() { printf("Q63 done\n"); return 0; }
+int main(){int n1,n2;scanf("%d",&n1);int a[n1];for(int i=0;i<n1;i++)scanf("%d",&a[i]);scanf("%d",&n2);int b[n2];for(int i=0;i<n2;i++)scanf("%d",&b[i]);for(int i=0;i<n1;i++)printf("%d ",a[i]);for(int i=0;i<n2;i++)printf("%d%s",b[i],i==n2-1?"\n":" ");return 0;}

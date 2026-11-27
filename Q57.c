@@ -1,7 +1,3 @@
-/*
-Q57 (File Handling)
-Take string input and change it to sentence case.
-*/
-
+/* Find the sum of array elements. */
 #include <stdio.h>
-int main() { printf("Q57 done\n"); return 0; }
+int main(){int n,x,s=0;scanf("%d",&n);for(int i=0;i<n;i++){scanf("%d",&x);s+=x;}printf("%d\n",s);return 0;}

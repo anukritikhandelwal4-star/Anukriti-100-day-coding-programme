@@ -1,6 +1,3 @@
-/*
-Q6 (C Programming Challenge)
-*/
-
+/* Write a program to swap two numbers using a third variable. */
 #include <stdio.h>
-int main() { return 0; }
+int main(){int a,b,t;scanf("%d %d",&a,&b);t=a;a=b;b=t;printf("After swap: %d %d\n",a,b);return 0;}

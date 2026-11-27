@@ -1,6 +1,3 @@
-/*
-Q10 (C Programming Challenge)
-*/
-
+/* Write a program to input time in seconds and convert it to hours:minutes:seconds format. */
 #include <stdio.h>
-int main() { return 0; }
+int main(){int s;scanf("%d",&s);printf("%d:%d:%d\n",s/3600,(s%3600)/60,s%60);return 0;}

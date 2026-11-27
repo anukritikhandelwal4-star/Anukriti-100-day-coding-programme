@@ -1,6 +1,3 @@
-/*
-Q97 (C Programming Challenge)
-*/
-
+/* Print the initials of a name. */
 #include <stdio.h>
-int main() { return 0; }
+int main(){char w;while(scanf("%s",w)==1)printf("%c.",w);printf("\n");return 0;}

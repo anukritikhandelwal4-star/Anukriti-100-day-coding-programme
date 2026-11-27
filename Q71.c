@@ -1,6 +1,3 @@
-/*
-Q71 (C Programming Challenge)
-*/
-
+/* Read and print a matrix. */
 #include <stdio.h>
-int main() { return 0; }
+int main(){int r,c;scanf("%d %d",&r,&c);int m[r][c];for(int i=0;i<r;i++)for(int j=0;j<c;j++)scanf("%d",&m[i][j]);for(int i=0;i<r;i++){for(int j=0;j<c;j++)printf("%d%s",m[i][j],j==c-1?"":" ");printf("\n");}return 0;}
